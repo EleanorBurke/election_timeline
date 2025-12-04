@@ -1,0 +1,270 @@
+{
+  "title": {
+    "text": {
+      "headline": "Election Security Vulnerabilities, 2000–2024",
+      "text": "Key U.S. events involving voter registration systems, electronic voting machines, vote counting, verification, and AI-driven misinformation."
+    }
+  },
+  "events": [
+    {
+      "start_date": {"year": "2000", "month": "11", "day": "07"},
+      "text": {
+        "headline": "Florida Recount and Bush v. Gore",
+        "text": "<b>Type:</b> Recount dispute<br><b>Category:</b> Vote counting<br><br>Florida's punch-card ballots created 'hanging chads' and inconsistent machine counts, leading to a highly contested recount and the Supreme Court's Bush v. Gore decision. <br><br><b>Significance:</b> Exposed failures in ballot design and tabulation; triggered nationwide voting reforms."
+      },
+      "type": "recount dispute",
+      "category": "vote counting",
+      "significance": "Exposed major failures in ballot design and machine tabulation, prompting reform."
+    },
+    {
+      "start_date": {"year": "2002", "month": "10", "day": "29"},
+      "text": {
+        "headline": "Help America Vote Act (HAVA)",
+        "text": "<b>Type:</b> Policy reform<br><b>Category:</b> Policy<br><br>HAVA is signed into law, providing funds to replace punch-card and lever machines with newer electronic systems and to standardize some election procedures.<br><br><b>Significance:</b> Accelerates adoption of electronic voting systems that later prove vulnerable and hard to audit."
+      },
+      "type": "policy reform",
+      "category": "policy",
+      "significance": "Drives nationwide transition to electronic voting, introducing new security risks."
+    },
+    {
+      "start_date": {"year": "2003", "month": "08", "day": "07"},
+      "text": {
+        "headline": "Diebold E-voting Source Code Leak",
+        "text": "<b>Type:</b> Security research<br><b>Category:</b> Voting machines<br><br>Source code for Diebold's AccuVote-TS electronic voting machines is leaked from a company server and analyzed by independent researchers.<br><br><b>Significance:</b> Reveals serious software vulnerabilities in widely deployed touch-screen voting systems."
+      },
+      "type": "security research",
+      "category": "voting machines",
+      "significance": "First major public demonstration that proprietary DRE code is insecure."
+    },
+    {
+      "start_date": {"year": "2004", "month": "11", "day": "02"},
+      "text": {
+        "headline": "Franklin County Phantom Votes",
+        "text": "<b>Type:</b> Machine malfunction<br><b>Category:</b> Vote counting<br><br>An electronic tabulator in Franklin County, Ohio, records 3,893 extra votes for George W. Bush due to a software error.<br><br><b>Significance:</b> Highlights susceptibility of central tabulators to software bugs affecting reported totals."
+      },
+      "type": "machine malfunction",
+      "category": "vote counting",
+      "significance": "Shows how tabulator bugs can inflate vote totals."
+    },
+    {
+      "start_date": {"year": "2004", "month": "11", "day": "02"},
+      "text": {
+        "headline": "Carteret County Lost Votes",
+        "text": "<b>Type:</b> Machine malfunction<br><b>Category:</b> Voting machines<br><br>In Carteret County, North Carolina, a UniLect DRE machine exceeds storage capacity and permanently loses 4,438 votes.<br><br><b>Significance:</b> Demonstrates catastrophic data-loss risk in paperless voting systems."
+      },
+      "type": "machine malfunction",
+      "category": "voting machines",
+      "significance": "Thousands of ballots are irretrievably lost due to machine limits."
+    },
+    {
+      "start_date": {"year": "2006", "month": "11", "day": "07"},
+      "text": {
+        "headline": "Sarasota Undervote Anomaly",
+        "text": "<b>Type:</b> Machine malfunction<br><b>Category:</b> Voting machines<br><br>ES&S iVotronic touchscreens in Sarasota County, Florida, record about 18,000 undervotes in a closely contested congressional race (FL-13).<br><br><b>Significance:</b> Usability and interface problems on DREs appear to disenfranchise voters and likely affect the outcome."
+      },
+      "type": "machine malfunction",
+      "category": "voting machines",
+      "significance": "Raises questions about machine interfaces and lost votes."
+    },
+    {
+      "start_date": {"year": "2007", "month": "08", "day": "03"},
+      "text": {
+        "headline": "California Top-to-Bottom Review",
+        "text": "<b>Type:</b> Security research<br><b>Category:</b> Voting machines<br><br>California’s Secretary of State releases the results of a comprehensive 'Top-to-Bottom Review' of Diebold, Hart, and Sequoia systems, finding serious exploitable vulnerabilities.<br><br><b>Significance:</b> One of the most influential state-led audits, showing systemic insecurity across multiple vendors."
+      },
+      "type": "security research",
+      "category": "voting machines",
+      "significance": "Formal state review documents pervasive vulnerabilities."
+    },
+    {
+      "start_date": {"year": "2010", "month": "09", "day": "28"},
+      "text": {
+        "headline": "D.C. Internet Voting System Hack",
+        "text": "<b>Type:</b> Cyber breach<br><b>Category:</b> Vote counting<br><br>During a public test, University of Michigan researchers successfully hack Washington D.C.’s online absentee ballot pilot, alter votes, and leave a calling card.<br><br><b>Significance:</b> Demonstrates that internet voting systems can be compromised and manipulated without detection."
+      },
+      "type": "cyber breach",
+      "category": "vote counting",
+      "significance": "Strong technical case against internet voting for public elections."
+    },
+    {
+      "start_date": {"year": "2012", "month": "11", "day": "06"},
+      "text": {
+        "headline": "Pennsylvania Touchscreen Vote-Flipping",
+        "text": "<b>Type:</b> Machine malfunction<br><b>Category:</b> Voting machines<br><br>A touchscreen DRE in Wilkes-Barre, Pennsylvania, is filmed flipping votes cast for Barack Obama to Mitt Romney before being recalibrated.<br><br><b>Significance:</b> Viral video fuels distrust in DRE calibration and accuracy."
+      },
+      "type": "machine malfunction",
+      "category": "voting machines",
+      "significance": "Publicly visible mis-recording of voter intent damages confidence."
+    },
+    {
+      "start_date": {"year": "2014", "month": "11", "day": "04"},
+      "text": {
+        "headline": "Alaska VRDB Breach",
+        "text": "<b>Type:</b> Cyber breach<br><b>Category:</b> Voter registration<br><br>Alaska’s statewide voter-registration database is compromised, exposing personal information of registered voters.<br><br><b>Significance:</b> Early example of state-level voter-registration infrastructure being directly targeted."
+      },
+      "type": "cyber breach",
+      "category": "voter registration",
+      "significance": "Shows that voter rolls themselves are attractive cyber targets."
+    },
+    {
+      "start_date": {"year": "2016", "month": "06", "day": "23"},
+      "text": {
+        "headline": "Illinois IVRS Breach",
+        "text": "<b>Type:</b> Cyber breach<br><b>Category:</b> Voter registration<br><br>Attackers breach the Illinois Voter Registration System (IVRS), ultimately accessing roughly 90,000 voter records with personal data.<br><br><b>Significance:</b> First publicly confirmed foreign exfiltration of a U.S. voter-registration database."
+      },
+      "type": "cyber breach",
+      "category": "voter registration",
+      "significance": "Confirms real-world compromise of a state VRDB."
+    },
+    {
+      "start_date": {"year": "2016", "month": "07", "day": "25"},
+      "text": {
+        "headline": "Arizona Registration System Credential Theft",
+        "text": "<b>Type:</b> Cyber breach<br><b>Category:</b> Voter registration<br><br>Arizona temporarily shuts down online voter registration after the FBI warns of credential theft and probing linked to foreign actors.<br><br><b>Significance:</b> Shows how stolen credentials, not just exploits, threaten election systems."
+      },
+      "type": "cyber breach",
+      "category": "voter registration",
+      "significance": "Highlights credential-based attacks on election infrastructure."
+    },
+    {
+      "start_date": {"year": "2016", "month": "10", "day": "07"},
+      "text": {
+        "headline": "DHS/ODNI Statement on Interference",
+        "text": "<b>Type:</b> Misinformation / interference<br><b>Category:</b> Misinformation<br><br>U.S. DHS and ODNI issue a joint statement formally attributing email hacks and influence efforts to the Russian government.<br><br><b>Significance:</b> First official acknowledgment that foreign disinformation and cyber operations targeted a U.S. election."
+      },
+      "type": "misinformation",
+      "category": "misinformation",
+      "significance": "Expands “election security” to include information operations."
+    },
+    {
+      "start_date": {"year": "2017", "month": "06", "day": "05"},
+      "text": {
+        "headline": "NSA Report on VR Systems Phishing",
+        "text": "<b>Type:</b> Cyber breach<br><b>Category:</b> Voter registration<br><br>An NSA report (later leaked) describes a GRU spear-phishing campaign against VR Systems, a vendor providing voter-registration software, and against local election officials.<br><br><b>Significance:</b> Vendor compromise threatens multiple states via shared software supply chain."
+      },
+      "type": "cyber breach",
+      "category": "voter registration",
+      "significance": "Shows risks from third-party election vendors."
+    },
+    {
+      "start_date": {"year": "2018", "month": "11", "day": "06"},
+      "text": {
+        "headline": "Georgia DRE Failures",
+        "text": "<b>Type:</b> Machine malfunction<br><b>Category:</b> Voting machines<br><br>During the 2018 midterms, Georgia’s aging DRE machines experience freezes, memory-card issues, and long lines in multiple precincts.<br><br><b>Significance:</b> Helps drive litigation and eventual replacement of paperless DREs with systems that produce paper records."
+      },
+      "type": "machine malfunction",
+      "category": "voting machines",
+      "significance": "Demonstrates reliability issues of legacy DREs under real election load."
+    },
+    {
+      "start_date": {"year": "2019", "month": "08", "day": "10"},
+      "text": {
+        "headline": "DEF CON Voting Machine Hacking Village",
+        "text": "<b>Type:</b> Security research<br><b>Category:</b> Voting machines<br><br>DEF CON’s Voting Village reports exploitable vulnerabilities in every voting machine model tested, including some in active use.<br><br><b>Significance:</b> Bipartisan evidence that many certified machines are not resilient to adversarial testing."
+      },
+      "type": "security research",
+      "category": "voting machines",
+      "significance": "Puts public, media, and lawmakers on notice about systemic vulnerabilities."
+    },
+    {
+      "start_date": {"year": "2020", "month": "03", "day": "03"},
+      "text": {
+        "headline": "Super Tuesday E-Pollbook Failures",
+        "text": "<b>Type:</b> System failure<br><b>Category:</b> Voter registration<br><br>On Super Tuesday, jurisdictions in Texas and California experience e-pollbook crashes and check-in problems, causing hours-long lines and some voters leaving without voting.<br><br><b>Significance:</b> Shows that digital check-in infrastructure can become a bottleneck and de facto disenfranchisement point."
+      },
+      "type": "system failure",
+      "category": "voter registration",
+      "significance": "Reveals that failures in front-end systems can suppress turnout."
+    },
+    {
+      "start_date": {"year": "2020", "month": "11", "day": "03"},
+      "text": {
+        "headline": "Antrim County Mis-Tabulation",
+        "text": "<b>Type:</b> Misconfiguration<br><b>Category:</b> Vote counting<br><br>In Antrim County, Michigan, an error in ballot-definition configuration leads to an incorrect unofficial tally briefly showing Biden winning a Republican county. The error is later corrected and confirmed by hand audit.<br><br><b>Significance:</b> A configuration mistake, not hacking, but it becomes a central narrative in election-fraud misinformation."
+      },
+      "type": "misconfiguration",
+      "category": "vote counting",
+      "significance": "Illustrates how ordinary admin errors can fuel conspiracy theories."
+    },
+    {
+      "start_date": {"year": "2021", "month": "01", "day": "07"},
+      "text": {
+        "headline": "Coffee County Software Copying",
+        "text": "<b>Type:</b> Unauthorized access<br><b>Category:</b> Voting machines<br><br>Allies of Donald Trump are granted access to Coffee County, Georgia’s election office and make full copies of Dominion voting-system software and data.<br><br><b>Significance:</b> Major insider-threat breach of chain-of-custody, raising long-term concerns about cloned software in the wild."
+      },
+      "type": "unauthorized access",
+      "category": "voting machines",
+      "significance": "Shows that insider facilitation can bypass technical controls completely."
+    },
+    {
+      "start_date": {"year": "2021", "month": "07", "day": "01"},
+      "text": {
+        "headline": "Halderman ICX Security Analysis",
+        "text": "<b>Type:</b> Security research<br><b>Category:</b> Voting machines<br><br>J. Alex Halderman completes a sealed report analyzing Georgia’s Dominion ImageCast X ballot-marking devices, describing multiple exploitable vulnerabilities.<br><br><b>Significance:</b> Later unsealed, it becomes a key technical document in debates over BMD security and patching."
+      },
+      "type": "security disclosure",
+      "category": "voting machines",
+      "significance": "Provides rigorous academic evidence of BMD vulnerabilities."
+    },
+    {
+      "start_date": {"year": "2022", "month": "01", "day": "28"},
+      "text": {
+        "headline": "Tina Peters Indictment",
+        "text": "<b>Type:</b> Unauthorized access<br><b>Category:</b> Voter registration<br><br>Colorado clerk Tina Peters is indicted for illegally imaging and leaking hard drives from county election systems following the 2020 election.<br><br><b>Significance:</b> High-profile insider case demonstrating that administrative misuse can expose sensitive election software and data."
+      },
+      "type": "unauthorized access",
+      "category": "voter registration",
+      "significance": "Shows that election insiders can pose major security risks."
+    },
+    {
+      "start_date": {"year": "2022", "month": "11", "day": "08"},
+      "text": {
+        "headline": "AI-Generated Ads in Midterms",
+        "text": "<b>Type:</b> Misinformation<br><b>Category:</b> Misinformation<br><br>AI-generated political images and videos appear in U.S. midterm messaging, including deepfake-style attack content shared online.<br><br><b>Significance:</b> Marks the entry of generative AI tools into mainstream election-influence campaigns."
+      },
+      "type": "misinformation",
+      "category": "misinformation",
+      "significance": "Shows how generative AI can cheaply scale persuasive content."
+    },
+    {
+      "start_date": {"year": "2023", "month": "06", "day": "15"},
+      "text": {
+        "headline": "Regulators Flag AI Deepfake Risks",
+        "text": "<b>Type:</b> AI threat recognition<br><b>Category:</b> Misinformation<br><br>Federal regulators and election officials publicly warn that AI-generated deepfakes threaten to mislead voters and undermine trust ahead of 2024 elections.<br><br><b>Significance:</b> Officially frames AI-generated content as a core election-security issue."
+      },
+      "type": "AI threat",
+      "category": "misinformation",
+      "significance": "Moves AI disinformation from hypothetical to regulatory concern."
+    },
+    {
+      "start_date": {"year": "2024", "month": "01", "day": "21"},
+      "text": {
+        "headline": "NH Biden Deepfake Robocall",
+        "text": "<b>Type:</b> AI impersonation attack<br><b>Category:</b> Misinformation<br><br>Before the New Hampshire primary, voters receive robocalls using an AI-cloned voice of President Biden, telling them to 'save' their vote for November and not vote in the primary.<br><br><b>Significance:</b> First widely reported AI voice-cloning incident directly aimed at voter suppression."
+      },
+      "type": "AI impersonation attack",
+      "category": "misinformation",
+      "significance": "Concrete example of AI used to manipulate voter behavior."
+    },
+    {
+      "start_date": {"year": "2024", "month": "08", "day": "02"},
+      "text": {
+        "headline": "Illinois Voter Database Exposure",
+        "text": "<b>Type:</b> Data exposure<br><b>Category:</b> Voter registration<br><br>A security researcher discovers that a contractor left multiple Illinois county voter-registration databases openly accessible online, exposing millions of records with SSNs, driver’s license numbers, and documents like death certificates.<br><br><b>Significance:</b> Shows that vendor misconfiguration—not just hacking—can massively compromise election-related personal data."
+      },
+      "type": "data exposure",
+      "category": "voter registration",
+      "significance": "Illustrates large-scale privacy and integrity risks from poor vendor security."
+    },
+    {
+      "start_date": {"year": "2023", "month": "07", "day": "28"},
+      "text": {
+        "headline": "ExpressVote XL Vulnerability Critique",
+        "text": "<b>Type:</b> Security research<br><b>Category:</b> Voting machines<br><br>Security researchers publish a detailed critique of ES&S ExpressVote XL ballot-marking devices, arguing that proposed fixes do not address core security and verifiability problems.<br><br><b>Significance:</b> Raises concerns about jurisdictions adopting machines that do not allow voters to reliably verify their printed ballots."
+      },
+      "type": "security research",
+      "category": "voting machines",
+      "significance": "Questions security claims of a high-profile BMD system."
+    }
+  ]
+}
